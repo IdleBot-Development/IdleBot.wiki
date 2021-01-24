@@ -1,0 +1,5 @@
+| Name | Required? | Description |
+| ---------- | ---- | --------------------------------------------------------|
+| `botToken` | Yes | This is the token for the bot you created on the Discord Developer Portal. For instructions on how to do this, go to [Installation](Installation#create-the-discord-bot--get-the-bot-token). |
+| `channelID` | Yes | This is the ID of the channel in Discord you want the bot to send player's alerts to. For instructions on how to do this, go to [Installation](Installation#get-the-channel-id). |
+| `customBotActivity`| No | This will be what the bot shows as its "activity status." `type` sets the activity type of the bot. This can `PLAYING`, `WATCHING`, or `LISTENING`. If you do not want to the bot to have a status, set the `type` to `NONE`. `message` is the message that appears after the activity type. You do not need to do anything to `message` if you don't want an activity status.
