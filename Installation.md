@@ -1,5 +1,3 @@
-This page will contain instructions on how to install IdleBot on a Spigot Server and set it up in a Discord server.
-
 ### Initial Setup
 1. Download and put the IdleBot Plugin JAR file in the plugins folder of your server.
 2. Run the server with the plugin. There will be an error when the server tries to start. This is because you need to add the `Bot Token` and `Channel ID` in the `config.yml`.
