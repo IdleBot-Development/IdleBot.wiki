@@ -1,0 +1,4 @@
+- [[Home]]
+- [[Installation]]
+- [[Discord Linkage]]
+- [[Commands]]
