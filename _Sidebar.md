@@ -1,4 +1,5 @@
 - [[Home]]
 - [[Installation]]
+- [[Config Options]]
 - [[Discord Linkage]]
 - [[Commands]]
