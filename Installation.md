@@ -5,6 +5,6 @@
 1. To make the bot, go to the [Discord Developer Portal](https://discord.com/developers/applications).
 2. Click "New Application" and name it whatever you want this bot to be called.
 3. Click the "Bot" tab, then "Add Bot." Then you can optionally upload an icon for the bot.
-4. Press the "Copy" button for the bot's token.
+4. Press the "Copy" button to get the bot token.
 ### Get the Channel ID
 Follow the instructions [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) to get the channel ID.
