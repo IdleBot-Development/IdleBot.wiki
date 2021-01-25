@@ -20,8 +20,8 @@ To set the location you want to go to run `/idlebot location <x|z> <coordinate (
 | Command Usage | Description |
 | ---------------------------------------- | ----------------------------------------------------------------------------------------- |
 | `/idlebot channel <public\|private>` | When set to private, all alerts will be sent to you privately instead of the designated server channel. When set to public, which is default, all alerts will be sent to the specified server channel. |
-| `/idlebot afk <true\|false> | If you are in the manual afkmode, setting the value to true will manually make you afk, and setting it to false will manually make you not afk. This is set to "false" by default. |
-| `/idlebot afkmode <auto\|manual>` | When set to auto, you will automatically become afk if you are idle for the specified amount of time. When set to manual, you will need to manually set whether you are afk with the `/idlebot afk` command |
+| `/idlebot afk <true\|false>` | If you are in the manual afkmode, setting the value to true will manually make you afk, and setting it to false will manually make you not afk. This is set to "false" by default. |
+| `/idlebot afkmode <auto\|manual>` | When set to auto, you will automatically become afk if you are idle for the specified amount of time. When set to manual, you will need to manually set whether you are afk with the `/idlebot afk` command. |
 | `/idlebot afktime <time in seconds>` | This command will set the amount of time you need to be idle will in the auto afkmode to be considered afk. The time specified must be within the minimum and maximum afktime set by the server admin. |
 
 ## Admin-Only
