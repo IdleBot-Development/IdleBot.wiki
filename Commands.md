@@ -1,5 +1,3 @@
-This page will contain information about the commands for the IdleBot plugin.
-
 ## Alerts
 
 For each of the commands below, if the last argument (`<true|false>`) is false, it will turn the respective alert off and you will not receive messages about it.
@@ -9,12 +7,18 @@ For each of the commands below, if the last argument (`<true|false>`) is false, 
 | `/idlebot alert damage <true\|false>` | When set to true, you will be notified if you take damage of any kind while AFK. |
 | `/idlebot alert death <true\|false>` | When set to true, you will be notified if you die while AFK. |
 | `/idlebot alert inventory <true\|false>` | When set to true, you will be notified if your inventory is full while AFK. (this means every slot in your inventory is completely full). |
-| `/idlebot alert xp <true\|false>` | When set to true, you will be notified if you reach the XP level you specified with `/idlebot xplevel <desired xp level>` while AFK. |
+| `/idlebot alert xp <true\|false>` | When set to true, you will be notified if you reach the specified XP level when AFK (see the XP Level Alert section for details). |
 | `/idlebot alert xlocation <true\|false>` | When set to true, you will be notified when you have entered the area past a specified x distance while AFK (see the Location Alert section for details). |
 | `/idlebot alert zlocation <true\|false>` | When set to true, you will be notified when you have entered the area past a specified z distance while AFK (see the Location Alert section for details). |
 
 ### Location Alert
 To set the location you want to go to run `/idlebot location <x|z> <coordinate (must be between -50,000,000 and 50,000,000)>`. For example, if you want to receive an alert when you cross x = 500, run `/idlebot location x 500`.
+
+### XP Level Alert
+To set the XP level you want to be notified at run `/idlebot xplevel <desired xp level>`. For example, if you want to receive an alert when you reach level 30, run `/idlebot xplevel 30`.
+
+### Info Command
+To view your current settings, type `/idlebot info`.
 
 ## General AFK
 | Command Usage | Description |
