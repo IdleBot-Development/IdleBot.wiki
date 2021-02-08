@@ -27,7 +27,9 @@ To view your current settings, type `/idlebot info`.
 | `/idlebot afk <true\|false>` | If you are in the manual afkmode, setting the value to true will manually make you afk, and setting it to false will manually make you not afk. This is set to "false" by default. |
 | `/idlebot afkmode <auto\|manual>` | When set to auto, you will automatically become afk if you are idle for the specified amount of time. When set to manual, you will need to manually set whether you are afk with the `/idlebot afk` command. |
 | `/idlebot afktime <time in seconds>` | This command will set the amount of time you need to be idle will in the auto afkmode to be considered afk. The time specified must be within the minimum and maximum afktime set by the server admin. |
+| `/idlebot cleardata` | This command will clears all the data you have with this plugin (eg. Discord ID, your alerts, general afk settings) once you type "y" in the chat after sending the command. If you type "n" after sending the command, it will cancel it. If you are server operator, see the additional features in the Admin-only commands section. |
 
 ## Admin-Only
-
-![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.pngkey.com%2Fpng%2Fdetail%2F5-56014_coming-soon-coming-soon-png-clipart.png&f=1&nofb=1)
+| Command Usage | Description |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `/idlebot cleardata [player username \| @online \| @offline]` | See the General AFK section for basic use of this command. The additional argument allows you to clear data for the player you specify, all players currently online (@online), or all players who have ever joined the server (@offline). Note that an offline player's data will not actually be cleared until they join the server again. This is because of a limitation in the Spigot API. |
