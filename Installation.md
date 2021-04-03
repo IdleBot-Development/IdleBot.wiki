@@ -10,4 +10,4 @@
 Follow the instructions [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) to get the channel ID.
 
 ---
-#### If you would like IdleBot to integrate with [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/), please [install and configure the DiscordSRV plugin](https://github.com/DiscordSRV/DiscordSRV/wiki/Installation). Then follow instructions here* to configure IdleBot.
+#### If you would like IdleBot to integrate with [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/), please [install and configure the DiscordSRV plugin](https://github.com/DiscordSRV/DiscordSRV/wiki/Installation). Then follow instructions [here](https://github.com/IdleBot-Development/IdleBot/wiki/DiscordSRV-Integration) to configure IdleBot.
