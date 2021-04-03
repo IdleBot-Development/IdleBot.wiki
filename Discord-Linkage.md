@@ -7,3 +7,6 @@
 *Note: The bot will not necessarily have the same name and avatar in your Discord server.*
 ## Unlinking Your Discord Username
 1. If you no longer want to receive alerts with the Discord username linked to your Minecraft username, run the command `/idlebot unlink`.
+
+## DiscordSRV
+When running either of these commands, you may get a message that the server is using DiscordSRV. In this case, run `/discord link` or `/discord unlink` instead.
