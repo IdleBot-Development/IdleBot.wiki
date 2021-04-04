@@ -1,11 +1,71 @@
-| Name | Must be modified? | Default value | First Version Added | Description |
- ---|---|---|---|---
-| `botToken` | Yes | `<Bot Token Here>` | v1.0.0 | This is the token for the bot you created on the Discord Developer Portal. For instructions on how to do this, go to [Installation](Installation#create-the-discord-bot--get-the-bot-token). |
-| `channelID` | Yes | `<Channel ID Here>` | v1.0.0 | This is the ID of the channel in Discord you want the bot to send player's alerts to. For instructions on how to do this, go to [Installation](Installation#get-the-channel-id). |
-| `discordSRV` | No | `false` | v1.2.0 | |
-| `customBotActivity`| No |  | v1.0.0 | This will be what the bot shows as its "activity status." `type` sets the activity type of the bot. This can `PLAYING`, `WATCHING`, or `LISTENING`. If you do not want to the bot to have a status, set the `type` to `NONE`. `message` is the message that appears after the activity type. You do not need to do anything to `message` if you don't want an activity status. |
-| `idleTime` | No |  | v1.0.0 | `defaultIdleTime` is the default time (in seconds) that a player must be idle for them to be considered AFK and for the bot to check for alerts. `maximumIdleTime` is the maximum idle time (in seconds) a player can set with the `/idlebot afktime` command. `minimumIdleTime` is the minimum idle time (in seconds) a player can set with the `/idlebot afktime` command. **We recommended keeping this value higher than or equal to 10.** |
-| `messageChannels` | No |  | v1.1.0 | If `publicChannelMessagesEnabled` is set to true, players will be able to set there channel to a public channel with `/idlebot channel public`, setting it to false prevents this. If `privateChannelMessagesEnabled` is set to true, players will be able to set there channel to a private channel with `/idlebot channel private`, setting it to false prevents this. `defaultMessageChannel` is the channel that is defaulted too when a user links IdleBot. This can be set to `public` or `private` (but the option it is set to must be enabled). |
-| `AFKMode` | No |  | v1.0.0 | When set to true, `autoAFKEnabled` will allow players to set their afkmode to auto with `/idlebot afkmode auto`. `manualAFKEnabled` will allow players to set their afkmode to manual with `/idlebot afkmode manual`. If either of these are set to false, they will not allow the player to switch to the respective afkmode. `defaultAFKMode` is the default afkmode for players when they link IdleBot. This can be set to `auto` or `manual`. |
-### Note about messageChannels
-If you previously allowed players to set their channel to private and then disabled private, any players with their channel set to private **will still have their channel set to private** (same for public). For now, the only way to forcefully fix this is to run `/idlebot clear data @offline` to clear all players' settings. The same goes for the AFKMode config settings.
+# Configuration
+### This list contains information about each IdleBot configuration option
+
+|Summary|Information|
+---|---
+|The bot token for the Discord bot you will use for IdleBot|[botToken](https://github.com/IdleBot-Development/IdleBot/wiki/botToken)|
+|The channel ID IdleBot will send messages in|[channelID](https://github.com/IdleBot-Development/IdleBot/wiki/channelID)|
+|Option to integrate DiscordSRV|[discordSRV](https://github.com/IdleBot-Development/IdleBot/wiki/DiscordSRV-Configuration-Option)|
+|Options to configure the ways IdleBot can send messages|[messageChannels](https://github.com/IdleBot-Development/IdleBot/wiki/messageChannels)|
+|Options to set the Discord Bot's status|[customBotActivity](https://github.com/IdleBot-Development/IdleBot/wiki/customBotActivity)|
+|Options to configure how players can mark themselves AFK|[AFKMode](https://github.com/IdleBot-Development/IdleBot/wiki/AFKMode)|
+|Options to set how players can mark themselves AFK automatically|[idleTime](https://github.com/IdleBot-Development/IdleBot/wiki/idleTime)|
+
+
+<details><summary>Default IdleBot configuration (v1.2.0)</summary>
+
+```yml
+# This is the configuration file for the IdleBot plugin!
+# More information and help can be found here(insert link)
+# Comments refer to the option BELOW them
+
+#    _____    _ _      ____        _
+#   |_   _|  | | |    |  _ \      | |
+#     | |  __| | | ___| |_) | ___ | |_
+#     | | / _` | |/ _ \  _ < / _ \| __|
+#    _| || (_| | |  __/ |_) | (_) | |_
+#   |_____\__,_|_|\___|____/ \___/ \__|
+
+# This is the token you get from your application in the Discord Developer Portal: https://discord.com/developers/applications | DO NOT INCLUDE THE <> | Ignored if discordSRV is true
+botToken: <Bot Token Here>
+# This is the ID of the Discord channel you want the bot to send messages to | DO NOT INCLUDE THE <> | Not needed if publicChannelMessagesEnabled is set to false
+channelID: <Channel ID Here>
+# Do you want this plugin to rely on DiscordSRV for account linking? (Recommended if you are using DiscordSRV)
+discordSRV: false
+
+messageChannels:
+  # Should players be allowed to have alerts sent to a public channel | default: true
+  publicChannelMessagesEnabled: true
+  # Should players be allowed to have alerts sent to a private channel | default: true
+  privateChannelMessagesEnabled: true
+  # The default message channel to set for players when they first link their account | default: public | options: [public, private]
+  defaultMessageChannel: public
+
+# Category ignored if discordSRV is true
+customBotActivity:
+  # The type of activity in the bot's Discord status | default: watching | options: [watching, listening, playing, none]
+  type: watching
+  # The second part of the bot's Discord status. For example, if this says "idle players" the bot's status could be "Watching idle players" | default: idle players
+  message: idle players
+
+AFKMode:
+  # Should players be allowed to go AFK just by standing still | default: true
+  autoAFKEnabled: true
+  # Should players be allowed to go AFK by typing a command | default: true
+  manualAFKEnabled: true
+  # The default mode for players to go AFK | default: auto | options: [auto, manual]
+  defaultAFKMode: auto
+
+idleTime:
+  # (s) The default idle time for players who do not set their own | this must be between minimum and maximum idle time set below minimum of 5 seconds | default: 120
+  defaultIdleTime: 120
+  # (s) The minimum idle time a player can set for themself | you can set this to a minimum of 5 seconds | default: 20
+  minimumIdleTime: 20
+  # (s) The maximum idle time a player can set for themself | you can set this to a maximum of 86400 seconds (1 day) | default: 600
+  maximumIdleTime: 600
+```
+</details>
+
+### Notes
+* #### When updating versions of IdleBot, it is best to delete the `config.yml` folder in the `IdleBot` directory and let it re-generate on the next server startup.
+* #### If you previously have a certain feature enabled and then disable it with the IdleBot config, players may still have it set from before. The only way to forcefully fix this is to run `/idlebot clear data @offline` to **clear every player's IdleBot data.** 
