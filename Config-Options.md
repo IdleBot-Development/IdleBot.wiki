@@ -67,5 +67,5 @@ idleTime:
 </details>
 
 ### Notes
-* #### When updating versions of IdleBot, it is best to delete the `config.yml` folder in the `IdleBot` directory and let it re-generate on the next server startup.
+* #### When updating versions of IdleBot, it is best to delete the `config.yml` file in the `IdleBot` directory and let it re-generate on the next server startup.
 * #### If you previously have a certain feature enabled and then disable it with the IdleBot config, players may still have it set from before. The only way to forcefully fix this is to run `/idlebot clear data @offline` to **clear every player's IdleBot data.** 
