@@ -10,13 +10,14 @@
 |Options to set the Discord Bot's status|[customBotActivity](https://github.com/IdleBot-Development/IdleBot/wiki/customBotActivity)|
 |Options to configure how players can mark themselves AFK|[AFKMode](https://github.com/IdleBot-Development/IdleBot/wiki/AFKMode)|
 |Options to set how players can mark themselves AFK automatically|[idleTime](https://github.com/IdleBot-Development/IdleBot/wiki/idleTime)|
+|Options to set how players can have alerts repeat after a certain time|[alertRepeatTimeout](https://github.com/IdleBot-Development/IdleBot/wiki/alertRepeatTimeout)|
 
 
-<details><summary>Default IdleBot configuration (v1.2.0)</summary>
+<details><summary>Default IdleBot configuration (v1.3.0)</summary>
 
 ```yml
 # This is the configuration file for the IdleBot plugin!
-# More information and help can be found here(insert link)
+# More information and help can be found here: https://github.com/IdleBot-Development/IdleBot/wiki
 # Comments refer to the option BELOW them
 
 #    _____    _ _      ____        _
@@ -33,6 +34,13 @@ channelID: <Channel ID Here>
 # Do you want this plugin to rely on DiscordSRV for account linking? (Recommended if you are using DiscordSRV)
 discordSRV: false
 
+# Category ignored if discordSRV is true
+customBotActivity:
+  # The type of activity in the bot's Discord status | default: watching | options: [watching, listening, playing, none]
+  type: watching
+  # The second part of the bot's Discord status. For example, if this says "idle players" the bot's status could be "Watching idle players" | default: idle players
+  message: idle players
+
 messageChannels:
   # Should players be allowed to have alerts sent to a public channel | default: true
   publicChannelMessagesEnabled: true
@@ -41,28 +49,32 @@ messageChannels:
   # The default message channel to set for players when they first link their account | default: public | options: [public, private]
   defaultMessageChannel: public
 
-# Category ignored if discordSRV is true
-customBotActivity:
-  # The type of activity in the bot's Discord status | default: watching | options: [watching, listening, playing, none]
-  type: watching
-  # The second part of the bot's Discord status. For example, if this says "idle players" the bot's status could be "Watching idle players" | default: idle players
-  message: idle players
-
 AFKMode:
   # Should players be allowed to go AFK just by standing still | default: true
   autoAFKEnabled: true
   # Should players be allowed to go AFK by typing a command | default: true
   manualAFKEnabled: true
+    # Should players be allowed to have alerts repeated without becoming AFK again | default: false
+  alertAutoTimeoutEnabled: false
   # The default mode for players to go AFK | default: auto | options: [auto, manual]
   defaultAFKMode: auto
 
 idleTime:
-  # (s) The default idle time for players who do not set their own | this must be between minimum and maximum idle time set below minimum of 5 seconds | default: 120
+  # (s) The default idle time for players who do not set their own | this must be between minimum and maximum idle time set below | default: 120
   defaultIdleTime: 120
-  # (s) The minimum idle time a player can set for themself | you can set this to a minimum of 5 seconds | default: 20
+  # (s) The minimum idle time a players can set for themselves | you can set this to a minimum of 5 seconds | default: 20
   minimumIdleTime: 20
-  # (s) The maximum idle time a player can set for themself | you can set this to a maximum of 86400 seconds (1 day) | default: 600
+  # (s) The maximum idle time a players can set for themselves | you can set this to a maximum of 86400 seconds (1 day) | default: 600
   maximumIdleTime: 600
+
+alertRepeatTimeout:
+  # (s) The default time between alerts for players who do not set their own | this must be between minimum and maximum alert repeat timeout set below | default: 20
+  defaultAlertRepeatTimeout: 20
+  # (s) The minimum time between alerts a players can set for themselves | you can set this to a minimum of 5 seconds | default: 10
+  # Users will be able to set their time to 0 regardless of what you set here. This disables alerts from repeating for the player.
+  minimumAlertRepeatTimeout: 10
+  # (s) The maximum time between alerts a players can set for themselves | you can set this to a maximum of 86400 seconds (1 day) | default: 120
+  maximumAlertRepeatTimeout: 120
 ```
 </details>
 
