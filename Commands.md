@@ -37,6 +37,9 @@ Running `/idlebot cleardata` will clear all the data you have with this plugin (
 | `/idlebot afk <true\|false>` | If you are in the manual afkmode, setting the value to true will manually make you afk, and setting it to false will manually make you not afk. This is set to "false" by default. |
 | `/idlebot afkmode <auto\|manual>` | When set to auto, you will automatically become afk if you are idle for the specified amount of time. When set to manual, you will need to manually set whether you are afk with the `/idlebot afk` command. |
 | `/idlebot afktime <time in seconds>` | This command will set the amount of time you need to be idle will in the auto afkmode to be considered afk. The time specified must be within the minimum and maximum afktime set by the server admin. |
+| `/idlebot alerttimeout <time in seconds>` | This command will set the amount of time between alerts of the same type. IdleBot will wait this number of seconds before alerting you again\*. Set to 0 to prevent IdleBot from repeating alerts until you become AFK again. |
+
+\* There is no repeat delay regardless of the set timeout for **advancement alerts**, **death alerts**, or **item break alerts**. These alerts will be sent every time they happen.
 
 ## Admin-Only
 | Command Usage | Description |
